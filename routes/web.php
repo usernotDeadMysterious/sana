@@ -28,4 +28,4 @@ Route::middleware('api')->group(function () {
 
 use App\Http\Controllers\ArtistController;
 
-Route::resource('artists', ArtistController::class);
+Route::resource('/artists', ArtistController::class);
